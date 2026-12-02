@@ -65,8 +65,8 @@
             </div>
             <div class="footer-contact">
                 <p class="footer-label">Need a little help?</p>
-                <a href="mailto:{{ $settings?->support_email ?? 'hello@vhbbeauty.com' }}">{{ $settings?->support_email ?? 'hello@vhbbeauty.com' }}</a>
-                <a href="tel:{{ $settings?->support_phone ?? '+84900000000' }}">{{ $settings?->support_phone ?? '+84 900 000 000' }}</a>
+                <a href="mailto:beauty@vihaba.vn">beauty@vihaba.vn</a>
+                <a href="tel:+84369082099">Hotline: (+84) 36 908 2099</a>
             </div>
         </div>
         <div class="container footer-bottom">
